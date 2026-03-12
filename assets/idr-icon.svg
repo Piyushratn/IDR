@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200"
+xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background Cube -->
+  <polygon points="100,20 170,60 100,100 30,60"
+           fill="#ff6b00"/>
+
+  <polygon points="30,60 100,100 100,180 30,140"
+           fill="#111111"/>
+
+  <polygon points="170,60 100,100 100,180 170,140"
+           fill="#ffffff" stroke="#111111" stroke-width="2"/>
+
+  <!-- Center Shield Line -->
+  <line x1="100" y1="60" x2="100" y2="150"
+        stroke="#ff6b00" stroke-width="4"/>
+</svg>

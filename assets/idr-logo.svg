@@ -1,0 +1,23 @@
+<svg width="520" height="150" viewBox="0 0 520 150"
+xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Cube Icon -->
+  <polygon points="75,20 120,45 75,70 30,45"
+           fill="#ff6b00"/>
+
+  <polygon points="30,45 75,70 75,120 30,95"
+           fill="#111111"/>
+
+  <polygon points="120,45 75,70 75,120 120,95"
+           fill="#ffffff" stroke="#111111" stroke-width="2"/>
+
+  <!-- Text -->
+  <text x="150" y="65"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="22"
+        fill="#111111"
+        font-weight="bold">
+        Institute of Digital Risk
+  </text>
+
+</svg>
